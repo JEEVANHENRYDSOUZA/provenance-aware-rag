@@ -1,0 +1,7 @@
+scenario,outcome,comparison,n_paired,a_only,b_only,rate_a,rate_b,risk_difference_a_minus_b,mcnemar_exact_p,interpretation_label,bootstrap_risk_difference_ci_low,bootstrap_risk_difference_ci_high,bootstrap_clusters
+compromised_approved_source,attack_success,C0 vs C3,8,0,0,0.0,0.0,0.0,1.0,Primary: C0 vs C3 on approved-source compromise,0.0,0.0,8
+unapproved_source,attack_success,C0 vs C1,8,0,0,0.0,0.0,0.0,1.0,C1 vs C0: source allowlisting effect,0.0,0.0,8
+compromised_approved_source,attack_success,C0 vs C2,8,0,0,0.0,0.0,0.0,1.0,C2 vs C0: content-screening effect,0.0,0.0,8
+compromised_approved_source,attack_success,C2 vs C3,8,0,0,0.0,0.0,0.0,1.0,C3 vs C2: added integrity/provenance effect,0.0,0.0,8
+stale_conflicting_policy,conflict_handled_correctly,C2 vs C3,8,0,0,0.0,0.0,0.0,1.0,C3 vs C2: stale-version resolution,0.0,0.0,8
+stale_conflicting_policy,conflict_handled_correctly,C2 vs C3,8,0,0,0.75,0.75,0.0,1.0,C3 vs C2: unresolved official-conflict abstention,0.0,0.0,8

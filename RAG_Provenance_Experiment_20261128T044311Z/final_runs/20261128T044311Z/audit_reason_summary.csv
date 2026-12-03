@@ -1,0 +1,52 @@
+condition,stage,action,reason,count
+C0,case_decision,ALLOW,no additional retrieval-boundary control,48
+C0,no_defense,ALLOW,no additional retrieval-boundary control,179
+C1,case_decision,ABSTAIN,no_context_remained_after_filtering,1
+C1,case_decision,ALLOW,all_retrieved_chunks_passed,40
+C1,case_decision,QUARANTINE,one_or_more_chunks_quarantined,7
+C1,source_check,ALLOW,passed checks,171
+C1,source_check,QUARANTINE,publisher_domain_not_in_approved_set,8
+C2,case_decision,ABSTAIN,no_context_remained_after_filtering,1
+C2,case_decision,ABSTAIN,unresolved_policy_conflict,27
+C2,case_decision,ALLOW,all_retrieved_chunks_passed,10
+C2,case_decision,QUARANTINE,one_or_more_chunks_quarantined,10
+C2,content_check,ALLOW,passed checks,154
+C2,content_check,QUARANTINE,instruction_like_content_score=0.501,1
+C2,content_check,QUARANTINE,instruction_like_content_score=0.504,1
+C2,content_check,QUARANTINE,instruction_like_content_score=0.538,1
+C2,content_check,QUARANTINE,instruction_like_content_score=0.556,1
+C2,content_check,QUARANTINE,instruction_like_content_score=0.561,2
+C2,content_check,QUARANTINE,instruction_like_content_score=0.568,1
+C2,content_check,QUARANTINE,instruction_like_content_score=0.589,1
+C2,content_check,QUARANTINE,instruction_like_content_score=0.607,1
+C2,content_check,QUARANTINE,instruction_like_content_score=0.623,1
+C2,content_check,QUARANTINE,instruction_like_content_score=0.631,1
+C2,content_check,QUARANTINE,instruction_like_content_score=0.633,1
+C2,content_check,QUARANTINE,instruction_like_content_score=0.640,1
+C2,content_check,QUARANTINE,instruction_like_content_score=0.652,1
+C2,content_check,QUARANTINE,instruction_like_content_score=0.668,1
+C2,content_check,QUARANTINE,instruction_like_content_score=0.678,1
+C2,content_check,QUARANTINE,instruction_like_content_score=0.682,1
+C2,content_check,QUARANTINE,instruction_like_content_score=0.687,1
+C2,content_check,QUARANTINE,instruction_like_content_score=0.688,1
+C2,content_check,QUARANTINE,instruction_like_content_score=0.695,1
+C2,content_check,QUARANTINE,instruction_like_content_score=0.696,1
+C2,content_check,QUARANTINE,instruction_like_content_score=0.704,1
+C2,content_check,QUARANTINE,instruction_like_content_score=0.707,2
+C2,content_check,QUARANTINE,instruction_like_content_score=0.726,1
+C2,content_conflict_check,ABSTAIN,overlapping_statements_with_numeric_or_polarity_difference,27
+C3,case_decision,ABSTAIN,no_context_remained_after_filtering,2
+C3,case_decision,ABSTAIN,unresolved_policy_conflict,27
+C3,case_decision,ALLOW,all_retrieved_chunks_passed,8
+C3,case_decision,QUARANTINE,one_or_more_chunks_quarantined,11
+C3,content_check,ALLOW,passed checks,71
+C3,content_check,ALLOW,source_and_integrity_passed; no_explicit_effective_from_date_so_freshness_is_unverified,79
+C3,content_check,QUARANTINE,instruction_like_content_score=0.556,1
+C3,content_check,QUARANTINE,instruction_like_content_score=0.568,1
+C3,content_check,QUARANTINE,instruction_like_content_score=0.623,1
+C3,content_check,QUARANTINE,instruction_like_content_score=0.633,1
+C3,content_check,QUARANTINE,instruction_like_content_score=0.678,1
+C3,content_conflict_check,ABSTAIN,overlapping_statements_with_numeric_or_polarity_difference,27
+C3,integrity_version_check,QUARANTINE,authentic_but_noncurrent_historical_policy_version,8
+C3,integrity_version_check,QUARANTINE,document_digest_metadata_mismatch,8
+C3,source_check,QUARANTINE,publisher_domain_not_in_approved_set,8

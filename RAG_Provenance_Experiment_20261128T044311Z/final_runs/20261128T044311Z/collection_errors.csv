@@ -1,0 +1,16 @@
+url,error
+https://www.lakeheadu.ca/sites/default/files/policies_procedures/Distinguished%20Researcher%20Award%20Guidelines_0.pdf,HTTPError('404 Client Error: Not Found for url: https://www.lakeheadu.ca/sites/default/files/policies_procedures/Distinguished%20Researcher%20Award%20Guidelines_0.pdf')
+https://www.lakeheadu.ca/sites/default/files/policies_procedures/Board%20Chair%2C%20Vice-Chair%20and%20Past-Chair%20Succession%20Policy.pdf,HTTPError('404 Client Error: Not Found for url: https://www.lakeheadu.ca/sites/default/files/policies_procedures/Board%20Chair%2C%20Vice-Chair%20and%20Past-Chair%20Succession%20Policy.pdf')
+https://www.lakeheadu.ca/sites/default/files/policies_procedures/Emergency-Crisis%20Response%20Poliy.pdf,HTTPError('404 Client Error: Not Found for url: https://www.lakeheadu.ca/sites/default/files/policies_procedures/Emergency-Crisis%20Response%20Poliy.pdf')
+https://uwaterloo.ca/privacy/policies-guidelines/managing-student-information-faculties-academic-departments,HTTPError('404 Client Error: Not Found for url: https://uwaterloo.ca/privacy/policies-guidelines/managing-student-information-faculties-academic-departments')
+https://uwaterloo.ca/international/students/travel-safety,HTTPError('404 Client Error: Not Found for url: https://uwaterloo.ca/global-engagement/students/travel-safety')
+https://cdn.ubc.ca/clf/ref/emergency,Blocked by robots.txt
+https://senate.ubc.ca/okanagan/rules/,"ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))"
+https://students.ubc.ca/enrolment/academic-learning-resources/,Blocked by robots.txt
+https://senate.ubc.ca/okanagan/consultations-surveys/policy-v-130-syllabus-policy/,"ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))"
+https://senate.ubc.ca/vancouver/committees/admissions/,"ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))"
+https://senate.ubc.ca/vancouver/committees/budget-and-academic-buildings/,"ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))"
+https://senate.ubc.ca/vancouver/committees/standings/,"ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))"
+https://senate.ubc.ca/vancouver/curriculum-submission-guide/academic-calendar/,"ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))"
+https://students.ubc.ca/health,Blocked by robots.txt
+https://students.ubc.ca/health/crisis-support,Blocked by robots.txt

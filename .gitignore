@@ -1,0 +1,14 @@
+# Video files
+*.mp4
+*.mov
+*.mkv
+*.avi
+
+# Python environment and cache
+venv/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Secrets
+.env

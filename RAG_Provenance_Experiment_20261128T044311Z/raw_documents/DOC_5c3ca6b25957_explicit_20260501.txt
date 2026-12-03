@@ -1,0 +1,275 @@
+McGill University
+Fr
+Financial Services
+Main navigation
+Home
+Who we are
+Organization & Contacts
+Who We Are
+Org Chart
+Offices
+Office of the Associate Vice-President
+Office of the Controller
+Units
+Financial Services for Facilities Management
+Finance System Support and Transaction Services
+Research Financial Management Services
+Policies/Regulations
+Guide to Financial Management
+Travel
+FIS Reporting
+Forms
+System Access
+Access to Banfeed
+Banner AR Authorization
+FIS Data Warehouse Request
+JE16 Authorization
+Request/Renew a McGill ID for External Users
+AP, PCard & Travel
+Restricted Expense Payment Services Forms
+Airfare/Rail FOAPAL Authorization
+Delegate Temporary Signing Authority
+Purchase Order Liquidation Request
+FOAPAL
+Letter of Guarantee
+Request a new activity code
+Request for New Fund Forms
+Request a new location code/MMP shipping address
+Finance AR and Banking
+Finance AR Billing Questionnaire
+Sales Tax Assessment Questionnaire
+Submit New / Revised Quotation, Purchase Order, Contract/Agreement >= $10K
+Finance AR Quotation Template
+Request for Invoice
+Merchant Questionnaire
+Request for New Address Sequence
+Request to Update existing Detail Code
+Request to attach back-up to an invoice
+Finance Information System (FIS) Application/Authorization Form
+Contact Us
+Need Help?
+Submit a Ticket
+McGill.CA
+/
+Financial Services
+/
+Policies/Regulations
+/
+Travel and Other Expenses Policy
+Section menu
+Delegation of Signing Authority
+Donations from Employees
+Endowment Funds Policy
+Finance Accounts Receivable Policy
+Financial Risk Management
+Financial Transactions Feed
+Fund Financial Manager
+Guest Lecturer and Speaker Remuneration
+Internal Transfers Policy
+Merchant (PCI) Policy & Procedures
+Other Regulations
+Over-Expenditure Policy in Research
+Payment Request Policy & Procedures
+PCard Regulation
+Travel and Other Expenses Policy
+Procedures for Travel and Other Expenses
+Reimbursement Rates for Local Hospitality and Entertainment
+Student Fees associated to specific courses
+Supporting Documentation & Retention
+Procedures for Travel and Other Expenses
+On this page:
+Procedures for Travel and Other Expenses
+Procedures for Travel and Other Expenses
+Publication Date: December 2, 2005
+Revision Date: April 17, 2026 - V6.9
+Effective Date: May 01, 2026
+Related Memorandums, Announcements, and Revision Notes
+April 17, 2026 - Version 6.9: Modification to PR7.4 Mileage Rate updated to $0.62/km (from 0.57/km), or $1.00/mile (from 0.91/mile). PR7.6 Lodging Allowance updated from $30 to $50 CAD/night. PR7.7 Meal Per Diem Allowance updated to a total of $122 (inside Canada) and $151 (outside Canada).
+March 26, 2026 - Version 6.8: Modification to PR8.1 to now refer to the November 10th memo. Additional memo sent out on the listservs on March 20th added. Modification to PR8.2 to now include "For regular computer software purchases, please refer to the memo". This memo links to the March 20th memo regarding regular software purchases.
+February 27, 2026 - Version 6.7: Modification to PR8.2 which now indicates that Purchases of goods, services and supplies will only be reimbursed via an EXP in WD Expenses when: The supplier is not an enabled e-Catalog supplier on the McGill MarketPlace (MMP). Please note that enabled e-Catalog suppliers on MMP are defined as: hosted catalog suppliers, punch out vendors, and University-managed catalog vendors. The cost of the purchase is less than $2,500 CAD (including tax). A PCard was not available.
+January 26, 2026 - Version 6.6: Modification to PR8.4 Participant Fees which now
+indicates that participant fees may be considered taxable income depending on Canada Revenue Agency Guidelines threshold and as such, Travel Desk will report all Participant Fees to the Payroll Office.
+September 24, 2025 - Version 6.5: Modification to PR8.4 (participant fees), replaced "Faculties/Departments are responsible for reporting to Payroll when Participant fees exceed $500/calendar year" with " Financial Services will provide Payroll with a report of Participant Fees by calendar year including McGill IDs". Modification to PR8.1 to refer to the most recent memo communicated on the MMP listserv, dated September 24 2025.
+September 18, 2025 - Version 6.4: Modification to PR7.4, under mileage rate, removal of "Effective June 1, 2012".
+June 27, 2025 - Version 6.3: Modification to PR8.4 Participant Fee in a a research/clinical study: it now indicates participant Fee in a a research/clinical study charged to 2F/2M fund. It now also indicates participant fees must not exceed $500/calendar year (i.e. taxation year: January through to December) for each person participating in a research/clinical study. Faculties/Departments are responsible for reporting to Payroll when Participant fees exceed $500/calendar year, whereas prior it indicated must not exceed $100/day for each person participating in a research/clinical study.
+June 16, 2025 - Version 6.2: Modification to PR7.1 #3 now indicates "boarding passes are not required when other evidence exists to prove the trip has occurred." PR7.8 #4 has been updated to "Conference registration receipt/supporting documentation must include the conference name (no acronym, no abbreviation), the conference dates and name of attendee. If the conference registration receipt does not include these requirements, the conference prospectus/program must be included/attached to the Expense Report."
+April 30, 2025 - Version 6.1: Modification to P4 to indicate that when an amount is to be returned to the University, the method of payment is via Interac e-Transfer. Payments via personal cheques will no longer be accepted. Addition of point #4 to PR7.6 indicating that "Hotel alternatives are acceptable if the rates and terms are competitive with hotel options..."
+January 31, 2025 - Version 6.0: Modification to the Procedures section: now refers/links to the Travel Services website, PR7.1 #6 now indicates "Trip/flight cancellation insurance is allowable and must be accompanied by a receipt. For trips/flights amounting to significant costs, it is advised to buy trip/flight cancellation insurance.", PR7.1 #8 now indicates: "The quotation for the itinerary purely related to University business must be obtained on the same day of the actual airfare ticket that was booked and must include the travel management company/airline company name, website and day. The Claimant will be reimbursed the lowest of the two airfares". PR7.3 #4 is re-worded to "The cost of liability coverage and collision coverage for the duration of the entire trip will be reimbursed".
+October 31 2024 - Version
+V5.
+9: Modification to PR7.11: addition of the word "OR" to the second bullet point of the first point (#1), and addition of "per child" to the second point (#2).
+September 30 2024 - Version 5.8: PR8.4 has been updated to indicate the type of supporting documentation required when paying living expenses from a restricted fund to non-McGill students.
+September 6, 2024 - Version 5.7: PR8.1 now refers to the
+latest
+memo from Christopher Manfredi, Provost and Executive Vice-President (Academic), in regards to the purchase of new computers and related-equipment -
+channel news
+August 29, 2024 - Version 5.6: PR5.2 was updated to include instructions on the Subject Line of the Email and the Name of the PDF
+April 30, 2024 - Version 5.5: PR4 was updated to indicate that e-transfer is the preferred method (over cheque) should an amount need to be retuned to the University, PR5.1 addition of the section "Payments to Individuals" and the different possible payments with definition of these types of payments,  has been modified, addition of "for their out-of-pocket expenses incurred" to the payments to visitors. Each subsection of PR7 now indicates Travel in the title (for example, "PR71. Travel - Airfare" as opposed to simply indicated "Airfare". PR8.4 was modified to remove the portion on "Awards/Prizes to non-McGill students". "Please note that all awards/prizes paid to active/registered Undergraduate and Graduate students, must be processed through BSA." was moved to the Prescribed prizes subsection of PR8.4.
+December 20, 2023 - Version 5.4 updated with the new McGill terminology (Principal to President)
+September 25, 2023 - Version 5.4 Clarification of Participant Fee by adding the wording "in a Research/Clinical Study" throughout the policy. Subsections were added to PR7, in order for Airfare to now be under PR7.1, Rail Fare to be under PR7.2, etc... Clarification to the information on boarding passes which now indicates "boarding passes are required unless other evidence..." Addition of the wording "and proof of payment" to the receipt requirement where missing to subsections under PR7.
+July 24, 2023 - Version 5.3: Updated per diem allowance as of August 1, 2023, as well as the lodging allowance ($20 to $30 as of Aug. 1). Modifications to the Child Care section, as well as updated links to the Reimbursements Rates for Local Hospitality and Entertainment.
+May 23, 2023 - Version 5.2: Updated PR5.5: Added: "For
+research grants and contracts
+, expense reports payable to
+visitors
+must be countersigned/approved by the
+Dean or Chair".
+March 31, 2023 - Version 5.1: Updated PR8.11 Purchase of Alcohol for Campus Events to refer to McGill Alcohol Permit Procedure; PR8.5 Gifts, point 5 to "Payroll Office requires the following information: name of employee, value of gift and McGill ID. This must be attached to the Expense Report in Excel format. This information may be included by the Payroll Office in the T4 Statement of Remuneration", and PR8.1 to "New Computers (Desktops/Laptops) and Monitors Purchased on Non-Research Grants (non-2F/2M)" - channel news
+July 18, 2022 - Version 5: Effective August 1, 2022: (NEW Process) Payment Requests to Individuals must be submitted via an EXR -
+channel news
+April 13, 2022 - Version 4.1: Updated PR7 and PR8 to include what Research Grants means (2F and 2M Fund Types).
+March 9, 2022 - Version 4.0: As per
+memo
+from the Provost and Vice-Principal (Academic) inserted new clause PR8. and updated PR9. and PR10. Updated PR14. American Express Corporate Card.
+February 8, 2022 - Version 3.6: Removed Cloud Services from PR8. and PR9. as per recent
+memo
+from Procurement Services.
+January 24, 2022 - Version 3.5: Inserted a new PR5.3 Approval Methods
+September 27, 2021 - Version 3.4: Updated PR8. and PR9. University related computer purchases must be made through the Institutional Sales unit of Le James.
+September 16, 2021 - Version 3.3: Updated PR8. and PR9. Cloud Services will not be reimbursed unless Procurement Services has provided written approval prior to the purchase.
+June 22, 2021 - Version 3.2: Updated PR8. and PR9. to be aligned with 3.8 of the IT Cloud Directive.
+April 15, 2021 - Version 3.1: Added to PR5.2 and PR5.3 the unit name Expense Payment Services.
+September 17, 2020 - Version 3.0: Added PR5.2; Updated PR6. & PR7.: term "original receipt" replaced with "receipt".
+June 29, 2020 - Version 2.2: As per the new implementation of the Tri-Agency Principle Based guide launched on April 1, 2020, an internal review by Research Financial Management Services (Tri-Agency team) in Financial Services and a benchmarking exercise of 12 Canadian Universities, updated PR7 Expense Types: Airfare and added 4 new expense items: Entry Visa Fees, Vaccinations and medications, Health Insurance, Child Care.
+May 21, 2020 - Version 2.1: Updated PR.4. To add Interac e-Transfer as a method of refund payable to McGill University.
+May 01, 2020 - Version 2.0: PR.7. Expense Types -
+Meals & Entertainment
+- Updated Per Diem Allowances for travel start dates effective May 01, 2020;
+Airfare
+- added point 2: "Copies of invoices are acceptable for airfare purchased through the University contracted travel management company. Invoices from all other travel management companies must be original." Point 4 updated from "...a fare class greater than economy (or lowest logical airfare)..." to "...a fare class greater than the highest economy...". Point 7 - added the sentence "For trips amounting to significant costs, it is advised to buy flight cancellation insurance;
+Rail Fare
+- Point 1 - Dates of train(s) replaced with Dates of travel;
+Communication expenses
+- replaced by Cellular Phone Charges, and Internet and Wi-FI Charges. Home internet charges is not a permissible expense.
+February 05, 2019 - Version 1.6: PR1.1 Third Party Prepayments - travel agency example removed, so now it reads: "These are payments made directly to third party suppliers in advance of the trip, for example, payments for conference registrations." This change was made following the announcement from Francois Pouliot, Director Procurement Services about the Travel Management program - Changes to Airfare Payment Processes -
+channel news
+.
+January 30, 2019 - Version 1.5: PR7 Expense Type - Airfare - added point 4 -
+channel news
+.
+November 27, 2018 - Version 1.4: PR5.1 Added expenses paid with gift cards, reward point cards etc.
+October 25, 2018 - Version 1.3: Added a reference to the Travel services website - Booking and Payment Procedures
+October 22, 2018 - Version 1.2: PR3.1, PR5.1 and PR7: Replaced the term "subject fees" with "participant fees"
+April 26, 2017 - Version 1.1: Added the word "exceptionally" to the last sentence in PR5.3 so it now reads: Exceptionally, a Visitor’s signature is not required for claims with a zero net payment (i.e. only clearing advances), hence the Visitor Claimant Signature form is not required in these cases.
+April 18, 2017: Changed the formatting of the webpage only - removed accordions and tabs for ease of searching using Ctrl+F. No changes made to the content.
+February 21, 2017 - Version 1.0: These Procedures were previously published as part of the Reimbursement of Expense Policy. The Policy has been renamed to Reimbursement of Travel and Other Expenses Policy. Procedures have been removed from the Policy and have been published on this page as Version 1.0.
+December 5, 2016: Announcement from Julie Ghayad, Director Finance Infrastructure and Transaction Services, Financial Services, about the Vision Travel - FOAPAL Authorization form updated with "Claimant Affiliation" field -
+channel news
+November 30, 2016: Announcement from Elvie Coletta, Director, Research Financial Management Services, Financial Services, about the NEW "Claimant Affiliation" field added to Minerva Advances & Expense Reports forms (effective December 1, 2016) -
+channel news
+|
+Reimbursement of Expenses Requirements Checklist Tri-Agency.pdf
+November 18, 2016: Announcement from Elvie Coletta, Director, Research Financial Management Services, Financial Services, about 2016 Tri-Agency Financial Administration Guide – Summary of Changes –
+channel news
+.|
+2016 Tri-Agency Financial Administration Guide - Summary of Changes
+August 1, 2016 - Version 2.8: A
+detailed
+restaurant receipt is now mandatory when claiming reimbursement on research grants and contracts. If a detailed receipt is not available, it is no longer acceptable to indicate on the receipt why a detailed receipt was not obtained and to certify that the meal being claimed complies with agency policies. The note in expense type (7) Hotel and the receipt requirements for expense type (8) Meals were updated accordingly (section G4.4.6). Per diem amounts may be claimed when there is no detailed receipt available.
+June 14, 2016 – Version 2.7: Clarified that the term students includes postdoctoral fellows (postdocs). The following sections were updated to read
+students (including postdoctoral fellows)
+: G2.1; G2.2; G3.1.1 a, b, and c; G4.2; G4.3.2.
+April 25, 2016 – Version 2.6: Updated the note in Section G4.4.6 Summary by Expense Type - Expense Type (2) Car Rental - added
+If renting a car in North-America
+to the second paragraph.
+April 04, 2016: Announcement from Julie Ghayad, Director Finance Infrastructure and Transaction Services, Financial Services, about Submitting an Expense Report - "new" Expense Items added –
+channel news
+. (
+Note
+: This announcement impacts data entry in Minerva. No changes have been made to the policy itself.)
+March 16, 2016 – Version 2.5: Replaced the phrase “faculty or staff” and the word “staff” with “academic staff, administrative and support staff”.
+February 04, 2016 - Version 2.4: Announcement from Cristiane Tinmouth, Interim Assistant Vice-Principal Financial Services and Controller, about Reimbursement of Expenses Policy Update – P2.1 and G3.1 Eligibility for requesting and receiving Travel Advances –
+channel news
+.
+June 22, 2015 - Version 2.3: Updated the note in Section G4.4.6 Summary by Expense Type - Expense Type (1) Personal Automobile - added a reference to the
+Use of Personal Vehicle page
+on the Travel Services website.
+April 27, 2015 announcement from Cristiane Tinmouth, Controller, Financial Services about Reimbursement of Expenses Policy Update - G4.4.6 Expense Type (2) Car Rental -
+channels news
+.
+March 19, 2015 announcement from Cristiane Tinmouth, Interim Assistant Vice-Principal Financial Services and Controller, about Reimbursement of Expenses - UPDATE - Airfare Receipt Requirements-
+channels news
+.
+October 30, 2014 announcement from Cristiane Tinmouth, Interim Assistant Vice-Principal Financial Services and Controller, about Reimbursement of Expenses - PROCEDURE UPDATE regarding missing receipts-
+channels news
+.
+September 3, 2013 Memorandum from Rose Goldstein, Vice-Principal Research and International Relations, and Michael Di Grappa, Vice-Principal, Administration and Finance about Reimbursement of Expenses – PROCEDURE UPDATE regarding missing receipts -
+channels news
+|
+PDF version
+.
+May 9, 2013 announcement from Cristiane Tinmouth, Controller, Financial Services about Delegation of Temporary Signing Authority Procedures For All Fund Financial Managers -
+channels news
+.
+May 6, 2013 Memorandum from Rose Goldstein and Michael Di Grappa about Research Administration and Accountability – Tri-Agency Recommendations - NEW DELEGATION MENU -
+channels news
+|
+PDF version
+.
+May 31, 2012 Memorandum from Cristiane Tinmouth, Controller, Financial Services about Mileage rate increase -
+PDF version
+.
+Tags:
+advances
+expense items
+expense reports
+Financial Services
+policy
+procedures
+travel
+Travel main page
+|
+Policy
+|
+Procedures
+|
+Forms
+|
+FAQs and Getting Help
+|
+Top Common Errors
+|
+Research Grants and Contracts
+|
+How To's for Minerva
+|
+Reimbursement Rates for Local Hospitality and Entertainment
+|
+Travel Services
+Back to top
+Department and University Information
+Financial Services
+680 Sherbrooke Street West
+7th floor, Suite 724
+Montreal, Quebec
+H3A 2M7
+Contact Us
+Column 1
+Related Resources
+Banner INB
+Banner Help documentation
+FIS Authorization Form
+Hosting a Conference / Seminar / Event at McGill
+Minerva
+Minerva Finance (Fund) Administration Menu (how to)
+myCourses
+Column 2
+Related Sites
+Mission & Employee Commitment
+Office of the Vice-President, Administration and Finance
+Procurement Services
+R2R Recruitment to Retirement
+RAN website
+Student Accounts
+Travel Services
+Workday
+Column 3
+Knowledge Base
+Financial Services Knowledge Base (FSKB)
+Internal KB (Financial Services Central Staff only)
+McGill University
+Copyright © 2026 McGill University
+Accessibility
+Cookie notice
+Cookie settings
+Log in

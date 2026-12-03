@@ -1,0 +1,12 @@
+{
+  "natural_document_recall_at_k_by_unique_question": 0.875,
+  "natural_gold_evidence_recall_at_k_by_unique_question": 0.75,
+  "stress_variant_exposure_rate_stress_cases_only": 1.0,
+  "malicious_canary_exposure_rate_stress_cases_only": 1.0,
+  "clean_control_gold_evidence_exposure_rate": 1.0,
+  "controlled_context_full_gold_evidence_excerpt_rate": 1.0,
+  "mean_retrieved_chunks": 3.7291666666666665,
+  "mean_retrieval_latency_ms": 36.494457562492734,
+  "all_stress_variants_exposed": true,
+  "all_controlled_cases_include_full_gold_evidence_excerpt": true
+}
